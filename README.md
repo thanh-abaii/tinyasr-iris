@@ -1,5 +1,7 @@
 # TinyASR Iris
 
+[Vietnamese model on Hugging Face](https://huggingface.co/dtthanh/tinyasr-iris) · [Benchmark report](benchmark-public-en-20261231.md) · [Reproduction guide](REPRODUCE.md)
+
 TinyASR Iris is an experimental Rust/Vulkan inference backend for the original Vietnamese [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) model on Intel Iris Xe running Windows 11 x64. Full credit for the model and original speech recognition engine goes to TelegramMessenger/TinyASR and upstream maintainer [dkaraush](https://github.com/dkaraush/tinyasr). Uncle Dao's contribution is the independent backend and evaluation, not model training or new weights.
 
 The project explores two questions. How much startup work can move to build time? How little memory can the encoder use while preserving transcription quality?
