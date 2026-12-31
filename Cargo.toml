@@ -1,0 +1,20 @@
+[package]
+name = "tinyasr-iris"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+authors = ["Dao Trung Thanh (Uncle Dao)"]
+publish = false
+
+[workspace]
+exclude = [".lab"]
+
+[dependencies]
+ash = { version = "=0.38.0", default-features = false, features = ["loaded","std"] }
+tinyasr = { path = ".lab/tinyasr" }
+
+[build-dependencies]
+naga = { version = "=27.0.3", features = ["wgsl-in","spv-out"] }
+
+[profile.release.package.naga]
+opt-level = 1
